@@ -1,0 +1,6 @@
+@pikeAPI_HostAddress = http://localhost:5065
+
+GET {{pikeAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
